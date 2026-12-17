@@ -1,6 +1,7 @@
 package net.ramos.tamalmod;
 
 import net.fabricmc.api.ModInitializer;
+import net.ramos.tamalmod.entity.ModEntities;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -12,6 +13,6 @@ public class TamalMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+		ModEntities.register();
 	}
 }
